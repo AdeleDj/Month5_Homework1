@@ -1,4 +1,5 @@
 from django.db import models
+from django.db.models import Avg
 
 # Create your models here.
 
@@ -17,6 +18,11 @@ class Product(models.Model):
 
     def __str__(self):
         return self.title
+    
+    @property
+    def rating(self):
+        avg = self.reviews.aggregate(avg=Avg('stars'))['avg']
+        return round(avg, 2) if avg else 0
 
 
 class Review(models.Model):
