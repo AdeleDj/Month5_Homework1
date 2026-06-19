@@ -1,0 +1,731 @@
+[
+  {
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+      "action_time": "2026-05-29T15:01:32.038Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "1",
+      "object_repr": "Молочные продукты",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+      "action_time": "2026-05-29T15:01:44.983Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "2",
+      "object_repr": "Овощи",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+      "action_time": "2026-05-29T15:01:53.764Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "3",
+      "object_repr": "Мясные продукты",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 4,
+    "fields": {
+      "action_time": "2026-05-29T15:01:59.823Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "4",
+      "object_repr": "Фрукты",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 5,
+    "fields": {
+      "action_time": "2026-05-29T15:02:26.801Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "1",
+      "object_repr": "Говядина",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 6,
+    "fields": {
+      "action_time": "2026-05-29T15:02:37.910Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "2",
+      "object_repr": "Курица",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 7,
+    "fields": {
+      "action_time": "2026-05-29T15:02:53.723Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "3",
+      "object_repr": "Рыба",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 8,
+    "fields": {
+      "action_time": "2026-05-29T15:03:07.074Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "4",
+      "object_repr": "Молоко",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 9,
+    "fields": {
+      "action_time": "2026-05-29T15:03:20.120Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "5",
+      "object_repr": "Творог",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 10,
+    "fields": {
+      "action_time": "2026-05-29T15:03:29.374Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "6",
+      "object_repr": "Сыр",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 11,
+    "fields": {
+      "action_time": "2026-05-29T15:03:44.153Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "7",
+      "object_repr": "Картофель",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 12,
+    "fields": {
+      "action_time": "2026-05-29T15:03:56.576Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "8",
+      "object_repr": "Морковь",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 13,
+    "fields": {
+      "action_time": "2026-05-29T15:04:06.628Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "9",
+      "object_repr": "Брокколи",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 14,
+    "fields": {
+      "action_time": "2026-05-29T15:04:18.120Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "10",
+      "object_repr": "Яблоки",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 15,
+    "fields": {
+      "action_time": "2026-05-29T15:04:30.104Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "11",
+      "object_repr": "Бананы",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 16,
+    "fields": {
+      "action_time": "2026-05-29T15:04:58.249Z",
+      "user": 1,
+      "content_type": 8,
+      "object_id": "12",
+      "object_repr": "Апельсины",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 17,
+    "fields": {
+      "action_time": "2026-05-29T16:37:15.079Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "1",
+      "object_repr": "good",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 18,
+    "fields": {
+      "action_time": "2026-05-29T16:37:31.324Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "2",
+      "object_repr": "bad",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 19,
+    "fields": {
+      "action_time": "2026-05-29T16:37:41.744Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "3",
+      "object_repr": "excellent",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 20,
+    "fields": {
+      "action_time": "2026-06-02T10:20:56.576Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "2",
+      "object_repr": "bad",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Stars\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 21,
+    "fields": {
+      "action_time": "2026-06-02T10:21:03.872Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "1",
+      "object_repr": "good",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Stars\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 22,
+    "fields": {
+      "action_time": "2026-06-02T10:21:41.422Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "4",
+      "object_repr": "not bad",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 23,
+    "fields": {
+      "action_time": "2026-06-02T10:21:53.563Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "5",
+      "object_repr": "very good",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 24,
+    "fields": {
+      "action_time": "2026-06-02T10:22:04.119Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "6",
+      "object_repr": "bad",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 25,
+    "fields": {
+      "action_time": "2026-06-02T10:35:30.068Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "6",
+      "object_repr": "bad",
+      "action_flag": 2,
+      "change_message": "[]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 26,
+    "fields": {
+      "action_time": "2026-06-02T10:35:53.051Z",
+      "user": 1,
+      "content_type": 9,
+      "object_id": "6",
+      "object_repr": "bad",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Stars\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 27,
+    "fields": {
+      "action_time": "2026-06-05T15:13:53.355Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "5",
+      "object_repr": "Бакалея",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 28,
+    "fields": {
+      "action_time": "2026-06-05T15:14:48.629Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "6",
+      "object_repr": "Бакалея",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 29,
+    "fields": {
+      "action_time": "2026-06-05T15:15:53.520Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "8",
+      "object_repr": "Бакалея",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 30,
+    "fields": {
+      "action_time": "2026-06-05T15:16:46.218Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "9",
+      "object_repr": "Бакалея",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 31,
+    "fields": {
+      "action_time": "2026-06-05T15:41:39.399Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "11",
+      "object_repr": "Бакалея",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 32,
+    "fields": {
+      "action_time": "2026-06-05T15:41:39.399Z",
+      "user": 1,
+      "content_type": 7,
+      "object_id": "10",
+      "object_repr": "Бакалея",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$Ihef3dLRVMMSnCk3OJeedJ$WItngps5ZGV74Evo4jO6l5qXeUPfuCz9jsIeFkK9iTU=",
+      "last_login": "2026-06-12T12:44:29.560Z",
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "",
+      "last_name": "",
+      "email": "",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-05-29T15:00:19.643Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$rTK7nXOk1QMHwKqssKpdEn$9VPLeDsJFxlD718FtO4aHS7P4ZFp+EcOk6eXRMI9t+U=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "admin2",
+      "first_name": "",
+      "last_name": "",
+      "email": "",
+      "is_staff": false,
+      "is_active": false,
+      "date_joined": "2026-06-12T12:43:56.482Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$vCv4wxFwzDQoAWtx3N8RSh$qGQtvawlhAxGORSgbH7Aakc3DHKDtmCiNFL6EMF3TEA=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "test",
+      "first_name": "",
+      "last_name": "",
+      "email": "",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-06-12T13:55:18.123Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "7jmdo9f1nxl9p8uj12vv7ah7gzvm3aju",
+    "fields": {
+      "session_data": ".eJxVjDsOwjAQBe_iGlnrX-KlpOcM1tpr4wBypDipEHeHSCmgfTPzXiLQttaw9byEicVZKHH63SKlR2474Du12yzT3NZlinJX5EG7vM6cn5fD_Tuo1Ou3NhhpdB6dhhG1HyJ6YhxIF8RkvAFbGNgZMioCEWLJiZSygFo5sFq8P8HcNuQ:1wVWDc:Ok8BYmTQAXjaa6AGyx0jl0jaH7w8BybCMEx7fPA58Vw",
+      "expire_date": "2026-06-19T15:12:20.913Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "eqg06i6fyf9y9gzpizld22tl115e7rof",
+    "fields": {
+      "session_data": ".eJxVjDsOwjAQBe_iGlnrX-KlpOcM1tpr4wBypDipEHeHSCmgfTPzXiLQttaw9byEicVZKHH63SKlR2474Du12yzT3NZlinJX5EG7vM6cn5fD_Tuo1Ou3NhhpdB6dhhG1HyJ6YhxIF8RkvAFbGNgZMioCEWLJiZSygFo5sFq8P8HcNuQ:1wSyhX:0wxy9hldPeTeCFP0Hgrhxq_tmIiyDwqGTIfbCoWwVb4",
+      "expire_date": "2026-06-12T15:00:43.332Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "jb64ro4wn3hymzzwch2jy21yca4z4nrt",
+    "fields": {
+      "session_data": ".eJxVjDsOwjAQBe_iGlnrX-KlpOcM1tpr4wBypDipEHeHSCmgfTPzXiLQttaw9byEicVZKHH63SKlR2474Du12yzT3NZlinJX5EG7vM6cn5fD_Tuo1Ou3NhhpdB6dhhG1HyJ6YhxIF8RkvAFbGNgZMioCEWLJiZSygFo5sFq8P8HcNuQ:1wY1FN:JamaoeUZRmX0f8iG2zocLJQtz2TcpotmsyAAlblaD-o",
+      "expire_date": "2026-06-26T12:44:29.563Z"
+    }
+  },
+  {
+    "model": "product.category",
+    "pk": 1,
+    "fields": {
+      "name": "Молочные продукты"
+    }
+  },
+  {
+    "model": "product.category",
+    "pk": 2,
+    "fields": {
+      "name": "Овощи"
+    }
+  },
+  {
+    "model": "product.category",
+    "pk": 3,
+    "fields": {
+      "name": "Мясные продукты"
+    }
+  },
+  {
+    "model": "product.category",
+    "pk": 4,
+    "fields": {
+      "name": "Фрукты"
+    }
+  },
+  {
+    "model": "product.category",
+    "pk": 7,
+    "fields": {
+      "name": "Бакалея"
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 1,
+    "fields": {
+      "title": "Говядина",
+      "description": "",
+      "price": 850.0,
+      "category": 3
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 2,
+    "fields": {
+      "title": "Курица",
+      "description": "",
+      "price": 500.0,
+      "category": 3
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 3,
+    "fields": {
+      "title": "Рыба",
+      "description": "",
+      "price": 750.0,
+      "category": 3
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 4,
+    "fields": {
+      "title": "Молоко",
+      "description": "",
+      "price": 100.0,
+      "category": 1
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 5,
+    "fields": {
+      "title": "Творог",
+      "description": "",
+      "price": 400.0,
+      "category": 1
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 6,
+    "fields": {
+      "title": "Сыр",
+      "description": "",
+      "price": 200.0,
+      "category": 1
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 7,
+    "fields": {
+      "title": "Картофель",
+      "description": "",
+      "price": 60.0,
+      "category": 2
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 8,
+    "fields": {
+      "title": "Морковь",
+      "description": "",
+      "price": 50.0,
+      "category": 2
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 9,
+    "fields": {
+      "title": "Брокколи",
+      "description": "",
+      "price": 300.0,
+      "category": 2
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 10,
+    "fields": {
+      "title": "Яблоки",
+      "description": "",
+      "price": 230.0,
+      "category": 4
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 11,
+    "fields": {
+      "title": "Бананы",
+      "description": "",
+      "price": 180.0,
+      "category": 4
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 12,
+    "fields": {
+      "title": "Апельсины",
+      "description": "",
+      "price": 270.0,
+      "category": 4
+    }
+  },
+  {
+    "model": "product.product",
+    "pk": 13,
+    "fields": {
+      "title": "Виноград",
+      "description": "aksmkamsxk",
+      "price": 200.0,
+      "category": null
+    }
+  },
+  {
+    "model": "product.review",
+    "pk": 1,
+    "fields": {
+      "text": "good",
+      "product": 1,
+      "stars": 4
+    }
+  },
+  {
+    "model": "product.review",
+    "pk": 2,
+    "fields": {
+      "text": "bad",
+      "product": 11,
+      "stars": 2
+    }
+  },
+  {
+    "model": "product.review",
+    "pk": 3,
+    "fields": {
+      "text": "excellent",
+      "product": 6,
+      "stars": 5
+    }
+  },
+  {
+    "model": "product.review",
+    "pk": 4,
+    "fields": {
+      "text": "not bad",
+      "product": 3,
+      "stars": 5
+    }
+  },
+  {
+    "model": "product.review",
+    "pk": 5,
+    "fields": {
+      "text": "very good",
+      "product": 2,
+      "stars": 5
+    }
+  },
+  {
+    "model": "product.review",
+    "pk": 6,
+    "fields": {
+      "text": "bad",
+      "product": 9,
+      "stars": 2
+    }
+  },
+  {
+    "model": "users.userconfirmation",
+    "pk": 1,
+    "fields": {
+      "user": 2,
+      "code": "952454"
+    }
+  },
+  {
+    "model": "authtoken.token",
+    "pk": "b2394101c8e9ed5766802742e36111aaabc84885",
+    "fields": {
+      "user": 3,
+      "created": "2026-06-12T13:59:46.164Z"
+    }
+  }
+]
